@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+section {
+    display: none;
+    padding: 100px 0;
+}
+/* Navigation */
+#nav {
+    background-color: linear-gradient(to right, #980ef5 50%, #101fe7 50%);
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+#nav h2 {
+    margin: 0;
+    font-family: 'Dancing Script', cursive;
+}
+
+#nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#nav li {
+    margin: 0 15px;
+}
+
+#nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#nav a:hover {
+    color: #ff6b35;
+}
+
+/* Sections */
+section {
+    padding: 100px 0 50px;
+    min-height: 100vh;
+}
+
+/* Welcome Page */
+#home {
+    display: flex;
+    height: 100vh;;
+}
+#home h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff6b35;
+    margin-bottom: 20px;
+}
+#home p {
+    font-size: 1.5em;
+    color:orange;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.left-grid, .right-grid {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-grid img {
+    max-width: 300px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.right-grid h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table of Contents */
+#contents {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+#contents h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.content-item {
+    background-color: #fff;
+    padding: 20px;
+    border-left: 5px solid #ff6b35;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.content-item:hover {
+    transform: translateY(-5px);
+}
+
+.content-item h3 {
+    margin: 0 0 10px 0;
+    color: #ff6b35;
+}
+
+/* About Me */
+#about {
+    background-color: #f5f5f5;
+}
+#about h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5em;
+    color: #ff6b35;
+    text-align: center;
+}
+
+#about .left-grid {
+    position: relative;
+}
+
+#about .left-grid img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -5%);
+    z-index: 2;
+}
+
+#about .right-grid h3 {
+    color: #ff6b35;
+    margin-bottom: 20px;
+}
+
+#about .work-exp{
+    background-color: #c0966f;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+/* Design Philosophy */
+#design {
+    background-color: #fff;
+    display: flex;
+    gap: 20px;
+    height: 100vh;
+    margin-top: 10%;
+    align-items: stretch;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+#design .left-grid, #design .right-grid {
+    flex: 1;
+    min-width: 280px;
+    padding: 30px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+#design .left-grid {
+    background: linear-gradient(145deg, #fff4d7 0%, #ffe8b3 100%);
+}
+
+#design .left-grid::before {
+    content: '';
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: rgba(255, 107, 53, 0.2);
+    top: 10px;
+    left: 10px;
+}
+
+#design .left-grid::after {
+    content: '';
+    position: absolute;
+    width: 170px;
+    height: 90px;
+    border-radius: 24px;
+    background: rgba(0, 0, 0, 0.05);
+    right: 10px;
+    bottom: 10px;
+    transform: rotate(22deg);
+}
+
+#design .left-grid h2,
+#design .left-grid p {
+    position: relative;
+    z-index: 2;
+}
+
+#design .right-grid {
+    background: #f7f7f7;
+    border: 1px solid #fff2e6;
+}
+
+#design .right-grid h3 {
+    color: #ff6b35;
+    margin-bottom: 10px;
+}
+
+#design .right-grid p {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    #design {
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+} 
+
+/* Technical Skills */
+#skills {
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.skills-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 10px;
+    max-width: 300px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card label {
+    display: block;
+    background-color: #cc5500;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Work Experience/Education */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background-color: #ff6b35;
+}
+
+.timeline-item {
+    background-color: #fff;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+    width: calc(50% - 30px);
+}
+
+.timeline-item:nth-child(even) {
+    left: 50%;
+    margin-left: 30px;
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item h4 {
+    color: #ff6b35;
+    margin-bottom: 10px;
+}
+
+/* Portfolio Projects */
+#portfolio {
+    background-color: #fff;
+    text-align: center;
+}
+
+#portfolio h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3em;
+    color: #ff6b35;
+}
+
+#portfolio ul {
+    list-style: none;
+    padding: 0;
+}
+
+#portfolio li {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+/* Project Showcase */
+#showcase {
+    background-color: #f5f5f5;
+}
+
+.showcase-layout {
+    display: flex;
+    align-items: center;
+}
+
+.left-preview {
+    flex: 1;
+    padding: 50px;
+}
+
+.preview-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.preview-card h3 {
+    color: #ff6b35;
+    margin-bottom: 15px;
+}
+
+.right-image {
+    flex: 2;
+    padding: 50px;
+    text-align: center;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+
+/* Contact */
+#contact {
+    background-color: #fff;
+    border: 3px solid #ff6b35;
+    margin: 50px;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 1;
+}
+
+#contact h2 {
+    color: #ff6b35;
+    margin-top: 30px;
+}
+
+#contact h3 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin: 10px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .left-grid, .right-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .skills-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        left: 0 !important;
+        text-align: left !important;
+        margin-left: 0;
+    }
+    
+    .showcase-layout {
+        flex-direction: column;
+    }
+    
+    .right-image {
+        margin-right: 0;
+        margin-top: 20px;
+    }
+}
